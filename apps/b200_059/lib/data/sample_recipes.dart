@@ -1,0 +1,113 @@
+import '../models/recipe.dart';
+
+List<Recipe> buildSampleRecipes() {
+  return <Recipe>[
+    Recipe(
+      id: 'r1',
+      title: 'Sunny Lemon Pasta',
+      description: 'A bright, zesty pasta that comes together in one pot.',
+      emoji: '🍋',
+      minutes: 20,
+      servings: 2,
+      ingredients: <String>[
+        '200 g spaghetti',
+        '1 lemon, zested and juiced',
+        '2 tbsp olive oil',
+        '40 g grated parmesan',
+        'Salt and black pepper',
+      ],
+      steps: <String>[
+        'Boil the spaghetti in salted water until al dente.',
+        'Whisk lemon zest, juice, olive oil and parmesan in a bowl.',
+        'Toss the hot pasta with the sauce and loosen with pasta water.',
+        'Season to taste and serve with extra parmesan.',
+      ],
+      isFavorite: true,
+    ),
+    Recipe(
+      id: 'r2',
+      title: 'Cozy Tomato Soup',
+      description: 'Silky roasted tomato soup with a hint of basil.',
+      emoji: '🍅',
+      minutes: 35,
+      servings: 4,
+      ingredients: <String>[
+        '1 kg ripe tomatoes, halved',
+        '1 onion, quartered',
+        '3 garlic cloves',
+        '2 tbsp olive oil',
+        '500 ml vegetable stock',
+        'A handful of basil leaves',
+      ],
+      steps: <String>[
+        'Roast tomatoes, onion and garlic with olive oil for 25 minutes.',
+        'Blend the roasted vegetables with the stock until smooth.',
+        'Simmer gently for 5 minutes and season.',
+        'Finish with torn basil and a swirl of olive oil.',
+      ],
+    ),
+    Recipe(
+      id: 'r3',
+      title: 'Weeknight Stir Fry',
+      description: 'Crisp vegetables and a glossy ginger-soy sauce.',
+      emoji: '🥦',
+      minutes: 15,
+      servings: 2,
+      ingredients: <String>[
+        '1 head of broccoli, cut into florets',
+        '1 red pepper, sliced',
+        '2 tbsp soy sauce',
+        '1 tsp grated ginger',
+        '1 tsp sesame oil',
+        'Steamed rice, to serve',
+      ],
+      steps: <String>[
+        'Heat a wok until very hot and add the sesame oil.',
+        'Stir fry the vegetables for 4 to 5 minutes.',
+        'Add soy sauce and ginger, tossing to coat.',
+        'Serve immediately over steamed rice.',
+      ],
+    ),
+    Recipe(
+      id: 'r4',
+      title: 'Berry Overnight Oats',
+      description: 'A make-ahead breakfast jar full of berries and oats.',
+      emoji: '🫐',
+      minutes: 5,
+      servings: 1,
+      ingredients: <String>[
+        '50 g rolled oats',
+        '150 ml milk of choice',
+        '1 tbsp chia seeds',
+        '1 tsp honey',
+        'A handful of mixed berries',
+      ],
+      steps: <String>[
+        'Mix oats, milk, chia seeds and honey in a jar.',
+        'Cover and chill overnight.',
+        'Top with berries before eating.',
+      ],
+    ),
+    Recipe(
+      id: 'r5',
+      title: 'Crispy Chickpea Salad',
+      description: 'Crunchy, herby and packed with protein.',
+      emoji: '🥗',
+      minutes: 25,
+      servings: 2,
+      ingredients: <String>[
+        '1 can of chickpeas, drained',
+        '1 tsp smoked paprika',
+        '1 cucumber, diced',
+        '100 g cherry tomatoes, halved',
+        '2 tbsp lemon dressing',
+        'Fresh parsley',
+      ],
+      steps: <String>[
+        'Roast the chickpeas with paprika for 20 minutes.',
+        'Combine cucumber, tomatoes and parsley in a bowl.',
+        'Add the warm chickpeas and dress just before serving.',
+      ],
+    ),
+  ];
+}
